@@ -2,6 +2,8 @@
 
 試験範囲資料の赤文字141語を、骨のプリントに書き込みながら復習するスマートフォン向けフラッシュカードアプリです。
 
+**アプリを開く：** https://lionemikosan-sketch.github.io/anatomy-one-final-review-app/
+
 ## 学習モード
 
 - 各骨：骨を選び、その骨の部位名を集中して確認
